@@ -1,0 +1,1 @@
+Welcome to the documentation of the GTA Coop mod, here you can find information about the client, server and more.
