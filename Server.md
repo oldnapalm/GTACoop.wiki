@@ -84,3 +84,31 @@ The server provides support for plugins for extending the server functionality. 
 ``` xml
 <GamemodeName>Race</GamemodeName>
 ```
+
+## Writing plugins
+
+To write plugins or gamemodes please see the guide [here](https://github.com/oldnapalm/GTACoOp/wiki/Development).
+
+# Common issues
+
+There are some issues you might run into, you can referrer to this page for solutions to some common problems.
+
+## System.InvalidOperationException: There is an error in XML document
+
+This error means you made a mistake while editing the server configuration, you can delete the `serverSettings.xml` to restore the original configuration.
+
+## Network WarningMessage: UPnP port forward failed
+
+You will see this warning during the server start, if you get this warning it means the automatic port forwarding failed. This is a non-fatal warning and can be safely ignored. You can also disable it by setting `UPnP` to `false` in the server configuration.
+
+## Failed to establish connection - no response from remote host
+
+You are unable to connect to your server, this could have many reasons but make sure you have gone over the [connecting](https://github.com/oldnapalm/GTACoOp/wiki/Server#connecting) guide.
+
+## Failed to load the dll from ... coreclr.dll
+
+Please make sure you have the latest version of Windows, only Windows 10 (1607 and above) or Windows Server 2022 are supported.
+
+## error: libunwind.so.8: cannot open shared object file
+
+This error happens on Linux when you do not have libunwind8 installed, please install it by running `apt-get install libunwind`.
