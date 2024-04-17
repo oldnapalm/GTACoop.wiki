@@ -1,4 +1,4 @@
-# Installing the mod
+# Installation
 
 Installing the mod can be done in a few steps, this page will guide you through the process.
 
@@ -41,13 +41,13 @@ The menu is the main interface for the GTA Coop mod, here you can connect to ser
 
 ## Server browser
 
-The server browser is a list of public servers on the master server. You can open the server browser by selecting it in the menu.
+The server browser is a list of servers on your LAN and public servers on the master server. You can open the server browser by selecting it in the menu.
 
 ## Connect
 
 To connect to a server manually you can enter the IP address, port and password in the menu, then you can click Connect to connect to the server.
 
-## Keys
+## Hotkeys
 
 - `T` - Chat
 - `Z` - Players list
@@ -67,16 +67,6 @@ Make sure you followed the installation instructions carefully and you did not f
 
 This is a message from the Menyoo mod, it conflicts with the `F9` key bind. Either change the Menyoo key bind or the GTA Coop key bind in `clientSettings.xml`.
 
-## Why does it say 100 servers listed while I only see 10 servers?
-
-The number of servers listed is the actual number of online servers listed, the server you see in the browser are only the servers you can actually reach. If you see no server at all that might indicate a network issue.
-
 ## Can I use LSPDFR with GTA Coop?
 
 The two mods can be installed and used simultaneously, however GTA Coop does not sync callouts or similar. You will be able to see your friend and NPCs they interact with, but you will not be able to interact with their NPCs.
-
-## When I open the server browser nothing happens or the mod crashes
-
-> NOTE: This question is from 2018, and has been fixed ever since. If you still encounter this you might be running an older version and should update your client. Newer version already default to the right master server and do no longer crash when the master server is offline.
-
-You are using the wrong master server, to fix this go into client settings and change the master server to `https://master.gtacoop.com`.
