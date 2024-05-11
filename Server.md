@@ -10,7 +10,7 @@ This page will guide you to setting up and running a GTA Coop server.
 
 ### Instructions
 
-- Download the [latest](https://github.com/oldnapalm/GTACoOp/releases/latest) server files for Windows and extract them.
+- Download the [latest](https://github.com/oldnapalm/GTACoop/releases/latest) server files for Windows and extract them.
 - Open `gtaserver.core.exe` and wait for the server completely start.
 - Gracefully shut down the server by pressing CTRL + C.
 - Browse to the newly created Configuration folder and edit `serverSettings.xml`.
@@ -27,7 +27,7 @@ This page will guide you to setting up and running a GTA Coop server.
 
 ### Instructions
 
-- Copy the url of the [latest](https://github.com/oldnapalm/GTACoOp/releases/latest) server files for Linux.
+- Copy the url of the [latest](https://github.com/oldnapalm/GTACoop/releases/latest) server files for Linux.
 - Download the ZIP file `wget <the link you copied>`, and extract them `unzip server-*.zip`.
 - Allow the executable execute privileges `chmod +x gtaserver.core`.
 - Run the server `./gtaserver.core`.
@@ -54,6 +54,8 @@ Start by finding the IP address of your server, you can do this by following the
 - Login to your router web interface ('Default Gateway' in `ipconfig` output).
 - Browse to the 'Port Forwarding' page.
 - Add a new entry, enter your server (computer) IP address, server port. And select UDP as protocol.
+
+Port forwarding details for various routers can be found [here](https://portforward.com/router.htm).
 
 ## Hamachi
 
@@ -87,7 +89,7 @@ The server provides support for plugins for extending the server functionality. 
 
 ## Writing plugins
 
-To write plugins or gamemodes please see the guide [here](https://github.com/oldnapalm/GTACoOp/wiki/Development).
+To write plugins or gamemodes please see the guide [here](https://github.com/oldnapalm/GTACoop/wiki/Development).
 
 # Common issues
 
@@ -103,7 +105,7 @@ You will see this warning during the server start, if you get this warning it me
 
 ## Failed to establish connection - no response from remote host
 
-You are unable to connect to your server, this could have many reasons but make sure you have gone over the [connecting](https://github.com/oldnapalm/GTACoOp/wiki/Server#connecting) guide.
+You are unable to connect to your server, this could have many reasons but make sure you have gone over the [connecting](https://github.com/oldnapalm/GTACoop/wiki/Server#connecting) guide.
 
 ## Failed to load the dll from ... coreclr.dll
 
