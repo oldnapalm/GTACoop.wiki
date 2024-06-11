@@ -37,7 +37,14 @@ This page will guide you to setting up and running a GTA Coop server.
 
 # Connecting
 
-After your server is ready you will be able to connect, however for others you connect you often need to do a bit more.
+After your server is ready you will be able to connect, however for others to connect you often need to do a bit more.
+
+## Add Windows Firewall rule
+
+Run in Command Prompt (as administrator)
+```
+netsh advfirewall firewall add rule name="gtaserver.core" dir=in action=allow protocol=UDP localport=4499
+```
 
 ## LAN
 
