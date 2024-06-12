@@ -24,10 +24,10 @@ To start with the installation you must find your game folder, this is where you
 - Open Steam and go to your library.
 - Right-click on 'Grand Theft Auto V' and under 'Manage' select 'Browse local files'.
 
-## Installation
+## Installing
 
 - Make sure you downloaded and installed ScriptHookV and ScriptHookVDotNet from the requirements (extract `dinput8.dll`, `ScriptHookV.dll` and all `ScriptHookVDotNet` files to the game folder).
-- Download the [latest](https://github.com/oldnapalm/GTACoOp/releases/latest) version of the mod.
+- Download the [latest](https://github.com/oldnapalm/GTACoop/releases/latest) version of the mod.
 - Create a folder `scripts` in the game folder.
 - Extract all the files to the scripts folder.
 
@@ -49,9 +49,11 @@ To connect to a server manually you can enter the IP address, port and password 
 
 ## Hotkeys
 
+- `F9` - Menu
 - `T` - Chat
 - `Z` - Players list
 - `G` - Enter vehicle as passenger
+- `N` - PushToTalk
 
 # Troubleshooting
 
