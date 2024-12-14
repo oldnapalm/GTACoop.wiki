@@ -9,6 +9,7 @@ This guide will help you get started with writing plugins for the server.
 
 ## Setup
 
+- Add https://gitlab.com/api/v4/projects/20574571/packages/nuget/index.json to NuGet package sources and build `gtaserver.core`.
 - Create a new project in Visual Studio and choose "Class Library (.NET 6)".
 - Add `gtaserver.core.dll` in the server folder as reference.
 - Create a new class such as 'Example' and inherit `IPlugin` (GTAServer.PluginAPI).
